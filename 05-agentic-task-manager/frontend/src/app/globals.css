@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand Palette - Liquid Editorial */
+  --color-onyx-paper: #f7f4ee;
+  --color-onyx-stone: #17130f;
+  --color-onyx-card: #fffdf8;
+  --color-onyx-muted: #ece5d8;
+  --color-onyx-muted-foreground: #665f55;
+  --color-onyx-navy: #183a5a;
+  --color-onyx-teal: #0f7b75;
+  --color-onyx-amber: #b96924;
+  --color-onyx-border: #d8cdbd;
+
+  /* Typography */
+  --font-serif: "Libre Baskerville", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "Geist Mono", monospace;
+}
+
+@utility glass-panel {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--color-onyx-border);
+}
+
+@utility glass-card {
+  background-color: rgba(255, 253, 248, 0.84);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--color-onyx-border);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@utility glass-card:hover {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  transform: translateY(-2px);
+  border-color: var(--color-onyx-teal);
+}
+
+body {
+  background-color: var(--color-onyx-paper);
+  color: var(--color-onyx-stone);
+  font-family: var(--font-sans);
+}

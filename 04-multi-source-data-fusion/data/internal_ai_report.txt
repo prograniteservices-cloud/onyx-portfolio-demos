@@ -1,0 +1,1 @@
+TechNova Solutions Internal Report 2025: Our internal tests show that Gemini-2.5-Flash has a 15% lower latency than previous generations when handling RRF-based retrieval tasks. We have deployed this across all our SEO Presence Hub clusters.

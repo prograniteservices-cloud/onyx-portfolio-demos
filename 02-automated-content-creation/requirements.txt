@@ -1,0 +1,5 @@
+chromadb
+langchain
+langchain-google-genai
+langchain-chroma
+python-dotenv

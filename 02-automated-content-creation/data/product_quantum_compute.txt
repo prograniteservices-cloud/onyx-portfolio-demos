@@ -1,0 +1,1 @@
+The TechNova Quantum Compute Instance offers unparalleled processing power for AI and Machine Learning workloads. Featuring the latest generation of tensor cores, it reduces model training time by up to 40%. Pricing starts at $0.05 per hour.

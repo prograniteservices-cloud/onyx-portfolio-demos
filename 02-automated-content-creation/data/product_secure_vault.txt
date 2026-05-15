@@ -1,0 +1,1 @@
+TechNova SecureVault is our enterprise-grade object storage solution. It features default at-rest AES-256 encryption, multi-region replication, and compliance with GDPR and HIPAA standards. It is ideal for storing sensitive customer data and medical records.
